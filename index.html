@@ -75,6 +75,7 @@
         <option value="CRM">CRM</option>
         <option value="Financeiro">Financeiro</option>
         <option value="Hospitalar">Hospitalar</option>
+        <option value="Hospitalار">Hospitalار</option>
         <option value="Imóveis">Imóveis</option>
         <option value="Integrações">Integrações</option>
         <option value="Notas Fiscais">Notas Fiscais</option>
@@ -89,6 +90,101 @@
       </select>
     </label>
   
+      <article class="nota">
+        <h2>4 de dezembro de 2026</h2>
+        
+        <section data-modulo="Apoio">
+          <h3>Apoio</h3>
+          <ul>
+            <li><span class="selo correcao">Correção</span> Corrigida a responsividade e o layout dos botões e filtros na tela de centro de custo x unidade de negócio. <span class="refs">NUM-3899</span></li>
+            <li><span class="selo correcao">Correção</span> Corrigido um problema de formatação em que textos de controle de permissão em ações em massa ultrapassavam os limites do card. <span class="refs">NUM-3919</span></li>
+          </ul>
+        </section>
+        <section data-modulo="Assistente de IA">
+          <h3>Assistente de IA</h3>
+          <ul>
+            <li><span class="selo melhoria">Melhoria</span> Aprimorada a curadoria do assistente para recomendação de gráficos, escolha de tipos e receitas validadas para painéis. <span class="refs">NUM-3666</span></li>
+            <li><span class="selo melhoria">Melhoria</span> Adicionada a curadoria do domínio de analítica ao assistente, incluindo painéis, biblioteca de gráficos e menus. <span class="refs">NUM-3601</span></li>
+            <li><span class="selo melhoria">Melhoria</span> Ajustada a curadoria do assistente para tratar o órgão emissor e a data de emissão de documentos como opcionais na criação de guias. <span class="refs">NUM-3216</span></li>
+            <li><span class="selo correcao">Correção</span> Atualizada a integração do assistente para suportar a versão 2 do módulo de contratos e removidas referências a operações antigas. <span class="refs">NUM-3602</span></li>
+          </ul>
+        </section>
+        <section data-modulo="Checklist">
+          <h3>Checklist</h3>
+          <ul>
+            <li><span class="selo melhoria">Melhoria</span> No calendário de formulários, a visão de mês agora destaca visualmente os dias abrangidos pelo filtro de semana. <span class="refs">NUM-4096</span></li>
+            <li><span class="selo correcao">Correção</span> Corrigida a posição em que novos passos aparecem ao ser adicionados no modo de fluxo do checklist. <span class="refs">NUM-4050</span></li>
+            <li><span class="selo correcao">Correção</span> O botão de tela cheia no editor de formulários em modo de fluxo voltou a funcionar corretamente. <span class="refs">NUM-4042</span></li>
+            <li><span class="selo correcao">Correção</span> A tela do painel do checklist agora exibe uma mensagem informativa de permissão em vez de erro de página não encontrada para usuários sem acesso de leitura às respostas. <span class="refs">NUM-3208</span></li>
+          </ul>
+        </section>
+        <section data-modulo="Contratos">
+          <h3>Contratos</h3>
+          <ul>
+            <li><span class="selo melhoria">Melhoria</span> A listagem de documentação foi alinhada ao padrão do sistema, incluindo seleção por checkbox, aba de visão geral e botões de ação. <span class="refs">NUM-3157</span></li>
+            <li><span class="selo correcao">Correção</span> Corrigida a exibição sem máscara de documentos e telefones na etapa de tipo e parte ao cadastrar novos contratos. <span class="refs">NUM-3186</span></li>
+            <li><span class="selo correcao">Correção</span> Drawers de cadastro em etapas no módulo de contratos deixaram de exibir a seta de retorno indevida, mantendo apenas o botão de fechar. <span class="refs">NUM-3185</span></li>
+            <li><span class="selo correcao">Correção</span> Cadastros em etapas no módulo de contratos agora impedem que o usuário pule etapas clicando diretamente na faixa de navegação. <span class="refs">NUM-3184</span></li>
+            <li><span class="selo correcao">Correção</span> Adicionada a etapa final de conclusão com resumo de dados no formulário de documentação. <span class="refs">NUM-3183</span></li>
+            <li><span class="selo correcao">Correção</span> A etapa de empresa e apropriação no cadastro de contratos passou a bloquear o avanço quando há campos obrigatórios vazios. <span class="refs">NUM-3173</span></li>
+            <li><span class="selo correcao">Correção</span> Clicar em um item na listagem de documentação passou a abrir o drawer de resumo em vez de iniciar diretamente o editor. <span class="refs">NUM-3167</span></li>
+            <li><span class="selo correcao">Correção</span> Adicionado o indicativo de asterisco em campos obrigatórios nas primeiras etapas do cadastro de documentação. <span class="refs">NUM-3150</span></li>
+            <li><span class="selo correcao">Correção</span> Adicionado o indicativo de obrigatoriedade com asterisco nos campos de apropriação no cadastro de contratos. <span class="refs">NUM-2095</span></li>
+          </ul>
+        </section>
+        <section data-modulo="Financeiro">
+          <h3>Financeiro</h3>
+          <ul>
+            <li><span class="selo correcao">Correção</span> Corrigida a consulta de indexadores nos cards do painel financeiro para evitar falhas de carregamento em dados acumulados. <span class="refs">NUM-3570</span></li>
+            <li><span class="selo correcao">Correção</span> Corrigida a consulta aos contadores e cards de indexadores no painel financeiro para evitar falhas de validação. <span class="refs">NUM-3560</span></li>
+          </ul>
+        </section>
+        <section data-modulo="Hospitalar">
+          <h3>Hospitalar</h3>
+          <ul>
+            <li><span class="selo novidade">Novidade</span> Profissionais de saúde, incluindo dentistas, agora podem ser cadastrados e vinculados utilizando o CRO, e as guias passam a aceitar e exibir essa informação. <span class="refs">NUM-3417, NUM-3533</span></li>
+            <li><span class="selo novidade">Novidade</span> Adicionada a geração e envio automático de PDF consolidado da guia ao liberá-la para agendamento. <span class="refs">NUM-3496</span></li>
+            <li><span class="selo novidade">Novidade</span> Adicionada a possibilidade de inserir anexos diretamente na aba de documentos do resumo da guia no hospitalar para envio ao sistema externo. <span class="refs">NUM-3416</span></li>
+            <li><span class="selo melhoria">Melhoria</span> O botão de consultar status da guia passou a funcionar independentemente da configuração da varredura periódica. <span class="refs">NUM-3751</span></li>
+            <li><span class="selo melhoria">Melhoria</span> A emissão de vias de documentos agora passa pelas regras de acesso do prontuário e registra a trilha de auditoria. <span class="refs">NUM-3694</span></li>
+            <li><span class="selo melhoria">Melhoria</span> Aprimorada a exibição de detalhes de falhas e o reenvio automático de guias presas por problemas temporários de automação. <span class="refs">NUM-3958, NUM-3982, NUM-4135</span></li>
+            <li><span class="selo correcao">Correção</span> Adicionada confirmação por modal ao clicar em arquivar guia na coluna de guias reprovadas. <span class="refs">NUM-3708</span></li>
+            <li><span class="selo correcao">Correção</span> Corrigido o layout da lista de sugestões na aba de divergências para ocupar menos espaço e exibir as informações de forma mais compacta. <span class="refs">NUM-3464</span></li>
+            <li><span class="selo correcao">Correção</span> Mensagens de erro ao tentar concluir guias com médicos não credenciados agora são exibidas corretamente na tela. <span class="refs">NUM-664</span></li>
+            <li><span class="selo correcao">Correção</span> O campo de validade da carteirinha no cadastro de guias passou a avisar quando a carteirinha estiver vencida, sem bloquear o salvamento. <span class="refs">NUM-35</span></li>
+          </ul>
+        </section>
+        <section data-modulo="Hospitalار">
+          <h3>Hospitalار</h3>
+          <ul>
+            <li><span class="selo correcao">Correção</span> Ajustada a exibição de CPFs na tabela de médicos habilitados para aplicar a máscara de proteção de dados. <span class="refs">NUM-2350</span></li>
+          </ul>
+        </section>
+        <section data-modulo="Suprimentos">
+          <h3>Suprimentos</h3>
+          <ul>
+            <li><span class="selo melhoria">Melhoria</span> A aba de pagamento nos detalhes do fornecedor no mapa de cotação passou a exibir a numeração sequencial das parcelas. <span class="refs">NUM-3476</span></li>
+            <li><span class="selo correcao">Correção</span> Corrigido um desvio de fuso horário ao editar a data final da coluna de melhor preço no mapa de cotação. <span class="refs">NUM-3709</span></li>
+          </ul>
+        </section>
+        <section data-modulo="Plataforma">
+          <h3>Plataforma</h3>
+          <ul>
+            <li><span class="selo novidade">Novidade</span> Adicionados os novos tipos de widget de tabela e tabela dinâmica aos painéis, com suporte a filtros cruzados e formatação. <span class="refs">NUM-3614</span></li>
+            <li><span class="selo novidade">Novidade</span> Gráficos de ranking, heatmap e linha nos painéis passaram a publicar filtros cruzados ao serem clicados. <span class="refs">NUM-3531</span></li>
+            <li><span class="selo novidade">Novidade</span> Adicionada a capacidade de configurar a quais filtros cruzados cada widget de painel deve reagir. <span class="refs">NUM-3530</span></li>
+            <li><span class="selo novidade">Novidade</span> Adicionada a funcionalidade de exportação de painéis inteiros em formatos de PDF, imagem e planilha com todas as abas. <span class="refs">NUM-3750</span></li>
+            <li><span class="selo melhoria">Melhoria</span> A exportação de widgets do painel agora suporta arquivos em Excel, imagens em PNG e arquivos CSV com rótulos e formatações legíveis. <span class="refs">NUM-3615</span></li>
+            <li><span class="selo correcao">Correção</span> Corrigido o comportamento de navegação do item de painéis no menu da analítica e garantida a exibição dos painéis marcados. <span class="refs">NUM-3600, NUM-3592</span></li>
+            <li><span class="selo correcao">Correção</span> O menu de contexto em linhas multissérie nos painéis passou a exibir corretamente as opções de filtrar e destacar para cada série. <span class="refs">NUM-3595</span></li>
+            <li><span class="selo correcao">Correção</span> Ajustada a margem esquerda em gráficos de barra horizontal para evitar o corte de rótulos longos nos eixos. <span class="refs">NUM-3591</span></li>
+            <li><span class="selo correcao">Correção</span> Corrigido o funcionamento das opções de filtro e destaque no menu de contexto dos widgets e removidos símbolos e emojis inadequados dos textos. <span class="refs">NUM-3574</span></li>
+            <li><span class="selo correcao">Correção</span> Adicionadas rotas no painel para as páginas de detalhe em tela cheia de títulos e lotes de pagamento. <span class="refs">NUM-3561</span></li>
+            <li><span class="selo correcao">Correção</span> Filtros cruzados e de drill em painéis agora são aplicados apenas a widgets que compartilham a mesma view do membro filtrado. <span class="refs">NUM-3529</span></li>
+          </ul>
+        </section>
+      </article>
+
       <article class="nota">
         <h2>27 de novembro de 2026</h2>
         
