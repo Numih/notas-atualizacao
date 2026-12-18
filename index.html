@@ -73,6 +73,7 @@
         <option value="Clínicas">Clínicas</option>
         <option value="Contratos">Contratos</option>
         <option value="CRM">CRM</option>
+        <option value="Documentos">Documentos</option>
         <option value="Financeiro">Financeiro</option>
         <option value="Hospitalar">Hospitalar</option>
         <option value="Hospitalار">Hospitalار</option>
@@ -90,6 +91,87 @@
       </select>
     </label>
   
+      <article class="nota">
+        <h2>18 de dezembro de 2026</h2>
+        
+        <section data-modulo="Agentes de IA">
+          <h3>Agentes de IA</h3>
+          <ul>
+            <li><span class="selo novidade">Novidade</span> Adicionado suporte para que as organizações utilizem suas próprias credenciais de provedores de IA para a execução dos agentes. <span class="refs">NUM-2716</span></li>
+            <li><span class="selo melhoria">Melhoria</span> Atualizado o formato de emissão de datas nas consultas do assistente para incluir frações de segundo em padrão universal. <span class="refs">NUM-3661</span></li>
+            <li><span class="selo correcao">Correção</span> Corrigido erro que interrompia a execução de rotinas programadas nos agentes e gerava falhas de processamento. <span class="refs">NUM-4532</span></li>
+          </ul>
+        </section>
+        <section data-modulo="Apoio">
+          <h3>Apoio</h3>
+          <ul>
+            <li><span class="selo melhoria">Melhoria</span> Removido o cadastro redundante de profissões no apoio, passando a utilizar diretamente o catálogo oficial de CBOs. <span class="refs">NUM-4391</span></li>
+            <li><span class="selo correcao">Correção</span> Corrigido problema de concorrência nas gravações do sistema que esgotava as conexões com o banco de dados e travava a inicialização de instâncias. <span class="refs">NUM-4020</span></li>
+          </ul>
+        </section>
+        <section data-modulo="Assistente de IA">
+          <h3>Assistente de IA</h3>
+          <ul>
+            <li><span class="selo melhoria">Melhoria</span> O conector com a assistente virtual foi ajustado para atender aos padrões de descrição e exibição de ferramentas exigidos no diretório oficial. <span class="refs">NUM-4440</span></li>
+            <li><span class="selo correcao">Correção</span> Corrigido problema em consultas do assistente que continham campos desatualizados, garantindo a integridade das respostas. <span class="refs">NUM-4441</span></li>
+          </ul>
+        </section>
+        <section data-modulo="Avaliações">
+          <h3>Avaliações</h3>
+          <ul>
+            <li><span class="selo novidade">Novidade</span> Adicionado suporte a reavaliações encadeadas para itens reprovados ou cancelados, permitindo iniciar um novo processo com referência ao anterior. <span class="refs">NUM-3171</span></li>
+            <li><span class="selo correcao">Correção</span> Corrigido o tratamento de processos que ficavam travados como pendentes após falhas técnicas em etapas de pré-aprovação. <span class="refs">NUM-2969</span></li>
+          </ul>
+        </section>
+        <section data-modulo="Checklist">
+          <h3>Checklist</h3>
+          <ul>
+            <li><span class="selo novidade">Novidade</span> O calendário de formulários foi reformulado com foco no dia atual, exibindo indicadores de itens pendentes, concluídos, agendados e atrasados dos últimos dias. <span class="refs">NUM-4463</span></li>
+            <li><span class="selo melhoria">Melhoria</span> Atualizado o componente de data e hora para emitir marcas temporais completas com alta precisão nos registros de formulários. <span class="refs">NUM-3648</span></li>
+          </ul>
+        </section>
+        <section data-modulo="Documentos">
+          <h3>Documentos</h3>
+          <ul>
+            <li><span class="selo novidade">Novidade</span> Adicionada a capacidade de dividir arquivos PDF grandes em partes menores de acordo com o limite de cada destino, incluindo capa gerada automaticamente. <span class="refs">NUM-3914</span></li>
+          </ul>
+        </section>
+        <section data-modulo="Hospitalar">
+          <h3>Hospitalar</h3>
+          <ul>
+            <li><span class="selo melhoria">Melhoria</span> O quadro de acompanhamento de guias passou a ignorar registros finalizados ou cancelados, otimizando o tempo de carregamento e a exibição na tela. <span class="refs">NUM-4538</span></li>
+            <li><span class="selo correcao">Correção</span> Os movimentos realizados no Tasy recusados por falta de informações obrigatórias agora aparecem de forma visível na guia, em vez de ficarem ocultos em tentativas sem aviso. <span class="refs">NUM-4539</span></li>
+            <li><span class="selo correcao">Correção</span> O dossiê da guia agora processa corretamente anexos PDF que possuem criptografia restritiva de permissões sem senha de abertura. <span class="refs">NUM-4204</span></li>
+          </ul>
+        </section>
+        <section data-modulo="PABX">
+          <h3>PABX</h3>
+          <ul>
+            <li><span class="selo novidade">Novidade</span> Todas as ligações telefônicas de entrada e de saída passaram a abrir um protocolo de atendimento automaticamente. <span class="refs">NUM-3855</span></li>
+            <li><span class="selo correcao">Correção</span> Corrigido erro de cadastro em troncos e ramais que forçava valores indesejados em campos de configuração e registro. <span class="refs">NUM-3934</span></li>
+            <li><span class="selo correcao">Correção</span> O sistema de PABX agora prioriza corretamente os troncos de operadora configurados, evitando o uso indevido de canais de voz de IA em ligações comuns. <span class="refs">NUM-3931</span></li>
+            <li><span class="selo correcao">Correção</span> Corrigido o reconhecimento de horários de atendimento nas chamadas de entrada, garantindo que o fluxo fora do expediente seja aplicado corretamente. <span class="refs">NUM-3930</span></li>
+            <li><span class="selo correcao">Correção</span> Corrigida a consolidação de registros de chamadas para que ligações atendidas que passam por URA ou filas não apareçam erroneamente como perdidas. <span class="refs">NUM-3929</span></li>
+            <li><span class="selo correcao">Correção</span> Ajustada a projeção inicial de dados no PABX para iniciar sem erros em centrais recriadas. <span class="refs">NUM-3922</span></li>
+          </ul>
+        </section>
+        <section data-modulo="Suprimentos">
+          <h3>Suprimentos</h3>
+          <ul>
+            <li><span class="selo melhoria">Melhoria</span> A aba de acompanhamento das solicitações de compra passou a exibir o nome do responsável por realizar cada cotação. <span class="refs">NUM-4192</span></li>
+            <li><span class="selo correcao">Correção</span> Corrigido erro que impedia a leitura de metadados em listagens de solicitações de compra. <span class="refs">NUM-3462</span></li>
+            <li><span class="selo correcao">Correção</span> Corrigida falha na reserva de estoque durante a aprovação de solicitações de materiais, evitando a rejeição indevida do processo. <span class="refs">NUM-3458</span></li>
+          </ul>
+        </section>
+        <section data-modulo="Plataforma">
+          <h3>Plataforma</h3>
+          <ul>
+            <li><span class="selo novidade">Novidade</span> Adicionado controle de unidades de medida no mapa de cotações, permitindo informar quantidades e preços na unidade do fornecedor com conversão imediata. <span class="refs">NUM-4112</span></li>
+            <li><span class="selo melhoria">Melhoria</span> O glossário do sistema passou a ser consultado em títulos de telas e telas de busca rápida, facilitando o acesso às definições. <span class="refs">NUM-4078</span></li>
+          </ul>
+        </section>
+      </article>
+
       <article class="nota">
         <h2>11 de dezembro de 2026</h2>
         
